@@ -6,6 +6,7 @@
 <title>蝦皮廣告出價試算｜最高點擊出價、損益兩平 ROAS 與目標 ROAS</title>
 <meta name="description" content="輸入售價、成本、平台費率與轉換率，算出蝦皮廣告不虧錢的最高點擊出價、損益兩平 ROAS，以及守住目標淨利率該設定的 ROAS。支援按點擊與按曝光兩種收費方式。">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="選品淨利精算引擎">
 <meta property="og:url" content="https://zerofans-ops.github.io/ads.html">
 <meta property="og:title" content="蝦皮廣告出價試算｜投廣告前先算出每次點擊最多付多少">
 <meta property="og:description" content="最高點擊出價、損益兩平 ROAS、目標 ROAS 一次算完，按點擊與按曝光收費都能算。">
@@ -148,6 +149,18 @@ footer{font-size:14px;color:var(--mute);display:grid;gap:12px}
 @media(min-width:640px){.kpi{grid-template-columns:repeat(3,minmax(0,1fr))}.flow{grid-template-columns:repeat(4,minmax(0,1fr))}.card,.tip{padding:22px 24px}.offer{padding:26px 24px}.veil{align-items:center;padding:24px}.dlg{max-width:440px;border-radius:16px}main{padding:24px}}
 @media(min-width:900px){.page{display:flex}.sum{display:none}aside{width:350px;flex:none;position:sticky;top:0;height:100vh;overflow-y:auto}main{flex:1;padding:28px 32px 40px}}
 @media(prefers-reduced-motion:no-preference){.zones i{transition:width .25s}.pin{transition:left .25s}html{scroll-behavior:smooth}}
+/* 商店區塊 */
+.shop{background:#fff;border:1px solid #0000000d;border-radius:12px;padding:18px 16px;box-shadow:0 1px 2px #0000000d}
+.shop .tag{font-size:14px;color:#5b6470}
+.shop h2{font-size:18px;font-weight:600;line-height:1.4;margin-top:4px}
+.shop .d{font-size:15px;line-height:1.6;color:#475569;margin-top:6px}
+.shop .go{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;margin-top:12px}
+.shop a{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:600;color:#047857;text-decoration:underline;text-underline-offset:3px}
+.shop a.b{text-decoration:none;border:1px solid #047857;border-radius:8px;padding:8px 18px}
+.shop a:hover{color:#065f46}
+.shop a:focus-visible{outline:2px solid #047857;outline-offset:2px}
+.shop .n{font-size:13px;line-height:1.55;color:#5b6470;margin-top:10px}
+@media(min-width:640px){.shop{padding:22px 24px}}
 </style>
 </head>
 <body>
@@ -241,6 +254,14 @@ footer{font-size:14px;color:var(--mute);display:grid;gap:12px}
     <h2>免費領取《蝦皮廣告開投前檢查表》</h2>
     <p>10 個項目，依蝦皮官方說明和毛利計算整理：目標 ROAS 怎麼起步、預算多久調一次、成效要看幾天、哪些數字容易看錯。登記後在本頁直接解鎖，不會另外寄信。</p>
     <button type="button" class="btn w" id="open">免費領取檢查表</button>
+  </section>
+
+  <section class="shop" id="shop" aria-labelledby="shopT">
+    <p class="tag">付費商品，由零粉販售</p>
+    <h2 id="shopT">電商商品文案 AI 提示詞包　NT$390</h2>
+    <p class="d">廣告帶來點擊之後，買家看到的是商品頁。這份提示詞包有 18 組可直接複製的提示詞，包含商品標題與標題 A/B 測試、商品描述、規格表和廣告短文案，附商品資料整理表。適合在蝦皮、官網或社群賣場賣東西的賣家。</p>
+    <div class="go"><a class="b" href="https://portaly.cc/zerofans/product/QgmuCZFzwNSwxGx490HL?utm_source=zerofans-tools&amp;utm_medium=web&amp;utm_campaign=ads" target="_blank" rel="noopener">看商品內容</a><a href="https://portaly.cc/zerofans?utm_source=zerofans-tools&amp;utm_medium=web&amp;utm_campaign=ads" target="_blank" rel="noopener">零粉商店全部商品</a></div>
+    <p class="n">連結會開新分頁，在 Portaly 商店結帳。售價依 2026 年 12 月 23 日商店頁，以結帳頁為準。數位內容付款後立即提供，不適用 7 日解除權，購買前請先看商品說明。</p>
   </section>
 
   <details>
